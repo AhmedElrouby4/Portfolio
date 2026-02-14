@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed Elrouby | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img src="formal photo.jpg" alt="Ahmed Elrouby">
+    <h1 id="name">Ahmed Elrouby</h1>
+    <p id="title">AI Engineer & Computer Science Student</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#about" id="navAbout">About</a>
+    <a href="#skills" id="navSkills">Skills</a>
+    <a href="#experience" id="navExperience">Experience</a>
+    <a href="#projects" id="navProjects">Projects</a>
+    <a href="#education" id="navEducation">Education</a>
+    <a href="#achievements" id="navAchievements">Achievements</a>
+    <a href="#contact" id="navContact">Contact</a>
+    <button onclick="toggleLang()">AR / EN</button>
+  </nav>
+
+  <!-- About -->
+  <section id="about">
+    <div class="about">
+      <h2 id="aboutTitle">About Me</h2>
+      <p id="aboutText">
+        AI Engineer and Computer Science student with hands-on experience in machine learning, NLP, and real-world projects. Interned at DEPI, gaining practical exposure to industry-level AI solutions, data analysis, and teamwork. Passionate about transforming data into impactful applications and continuously enhancing technical and problem-solving skills.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="skills">
+      <h2 id="skillsTitle">Skills</h2>
+      <div class="skills-list">
+        <div class="card">Python</div>
+        <div class="card">SQL</div>
+        <div class="card">Machine Learning</div>
+        <div class="card">Deep Learning</div>
+        <div class="card">NLP</div>
+        <div class="card">TensorFlow / Keras</div>
+        <div class="card">Scikit-learn</div>
+        <div class="card">Git & GitHub</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <div class="experience">
+      <h2 id="expTitle">Experience</h2>
+      <h3 id="expRole">AI Intern – DEPI</h3>
+      <p id="expText">
+        Worked on real-world AI projects, data preprocessing, model training, and evaluation. Collaborated with teams to deliver quality results while enhancing technical and professional skills.
+      </p>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="projects">
+      <h2 id="projectsTitle">Projects</h2>
+      <div class="projects-list">
+        <div class="card">
+          <h3 id="proj1Title">Sentiment Analysis</h3>
+          <p id="proj1Text">Restaurant reviews classification using NLP.</p>
+          <a href="https://github.com/AhmedElrouby4/NLP_Project" target="_blank">View on GitHub</a>
+        </div>
+        <div class="card">
+          <h3 id="proj2Title">Train Booking System</h3>
+          <p id="proj2Text">Booking and tracking system (Team Project).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <div class="education">
+      <h2 id="eduTitle">Education & Certifications</h2>
+      <div class="card">
+        <h3>Minia National University</h3>
+        <p>Faculty of Computers and Artificial Intelligence – 3rd Year Student</p>
+      </div>
+      <div class="card">
+        <h3>Courses & Certifications</h3>
+        <ul>
+          <li>Python for Data Science and Machine Learning – Udemy</li>
+          <li>The Python and Django Learning Guide – Udemy</li>
+          <li>Dart Programming Language – Udemy</li>
+          <li>Project Management – PMI</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements">
+    <div class="achievements">
+      <h2 id="achieveTitle">Achievements</h2>
+      <div class="card">Top 5 in University AI Hackathon 2025</div>
+      <div class="card">Published NLP Project on GitHub with 500+ stars</div>
+      <div class="card">Recognized for excellence in AI internship at DEPI</div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="contact">
+      <h2 id="contactTitle">Contact</h2>
+      <a href="mailto:ah3040861@gmail.com">ah3040861@gmail.com</a>
+      <a href="https://www.linkedin.com/in/ahmedelroubyy" target="_blank">LinkedIn</a>
+      <a href="https://github.com/AhmedElrouby4" target="_blank">GitHub</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Ahmed Elrouby. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    let isArabic = false;
+
+    function toggleLang() {
+      isArabic = !isArabic;
+      if(isArabic){
+        document.body.dir = "rtl";
+
+        document.getElementById("name").textContent = "أحمد الروبي";
+        document.getElementById("title").textContent = "مهندس ذكاء اصطناعي وطالب علوم حاسب";
+
+        document.getElementById("navAbout").textContent = "نبذة";
+        document.getElementById("navSkills").textContent = "المهارات";
+        document.getElementById("navExperience").textContent = "الخبرة";
+        document.getElementById("navProjects").textContent = "المشاريع";
+        document.getElementById("navEducation").textContent = "التعليم";
+        document.getElementById("navAchievements").textContent = "الإنجازات";
+        document.getElementById("navContact").textContent = "تواصل";
+
+        document.getElementById("aboutTitle").textContent = "نبذة عني";
+        document.getElementById("aboutText").textContent = "مهندس ذكاء اصطناعي وطالب علوم حاسب، عندي خبرة عملية في تعلم الآلة، NLP والمشاريع الواقعية. تدربت في DEPI واكتسبت خبرة في حلول الذكاء الاصطناعي، تحليل البيانات والعمل الجماعي. شغوف بتحويل البيانات لتطبيقات ذات تأثير وتحسين مهاراتي التقنية وحل المشكلات باستمرار.";
+
+        document.getElementById("skillsTitle").textContent = "المهارات";
+
+        document.getElementById("expTitle").textContent = "الخبرة";
+        document.getElementById("expRole").textContent = "متدرب ذكاء اصطناعي – DEPI";
+        document.getElementById("expText").textContent = "عملت على مشاريع واقعية في الذكاء الاصطناعي، معالجة البيانات، تدريب النماذج، وتعاونت مع الفريق لتحقيق نتائج مميزة.";
+
+        document.getElementById("projectsTitle").textContent = "المشاريع";
+        document.getElementById("proj1Title").textContent = "تحليل المشاعر";
+        document.getElementById("proj1Text").textContent = "تصنيف تقييمات المطاعم باستخدام NLP.";
+        document.getElementById("proj2Title").textContent = "نظام حجز القطارات";
+        document.getElementById("proj2Text").textContent = "نظام حجز وتتبع (مشروع جماعي).";
+
+        document.getElementById("eduTitle").textContent = "التعليم والشهادات";
+
+        document.getElementById("achieveTitle").textContent = "الإنجازات";
+
+        document.getElementById("contactTitle").textContent = "تواصل معي";
+
+      } else {
+        document.body.dir = "ltr";
+
+        document.getElementById("name").textContent = "Ahmed Elrouby";
+        document.getElementById("title").textContent = "AI Engineer & Computer Science Student";
+
+        document.getElementById("navAbout").textContent = "About";
+        document.getElementById("navSkills").textContent = "Skills";
+        document.getElementById("navExperience").textContent = "Experience";
+        document.getElementById("navProjects").textContent = "Projects";
+        document.getElementById("navEducation").textContent = "Education";
+        document.getElementById("navAchievements").textContent = "Achievements";
+        document.getElementById("navContact").textContent = "Contact";
+
+        document.getElementById("aboutTitle").textContent = "About Me";
+        document.getElementById("aboutText").textContent = "AI Engineer and Computer Science student with hands-on experience in machine learning, NLP, and real-world projects. Interned at DEPI, gaining practical exposure to industry-level AI solutions, data analysis, and teamwork. Passionate about transforming data into impactful applications and continuously enhancing technical and problem-solving skills.";
+
+        document.getElementById("skillsTitle").textContent = "Skills";
+
+        document.getElementById("expTitle").textContent = "Experience";
+        document.getElementById("expRole").textContent = "AI Intern – DEPI";
+        document.getElementById("expText").textContent = "Worked on real-world AI projects, data preprocessing, model training, and evaluation. Collaborated with teams to deliver quality results while enhancing technical and professional skills.";
+
+        document.getElementById("projectsTitle").textContent = "Projects";
+        document.getElementById("proj1Title").textContent = "Sentiment Analysis";
+        document.getElementById("proj1Text").textContent = "Restaurant reviews classification using NLP.";
+        document.getElementById("proj2Title").textContent = "Train Booking System";
+        document.getElementById("proj2Text").textContent = "Booking and tracking system (Team Project).";
+
+        document.getElementById("eduTitle").textContent = "Education & Certifications";
+
+        document.getElementById("achieveTitle").textContent = "Achievements";
+
+        document.getElementById("contactTitle").textContent = "Contact";
+      }
+    }
+  </script>
+
+</body>
+</html>
